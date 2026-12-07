@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>예제 9-5 · 계단식 지연으로 순서대로 나타내기</title>
+  <style>
+    .메뉴 {
+      list-style: none; padding: 12px; display: flex; gap: 8px;
+      border: 2px dashed #cbd5e1; border-radius: 10px;
+    }
+
+    .메뉴 li {
+      padding: 10px 16px; background: #dce9fa; border-radius: 8px;
+      opacity: 0.25;               /* 평소엔 흐리게 */
+      transition: opacity 0.4s;    /* 0.4초 동안 진해짐 */
+    }
+
+    /* 메뉴에 마우스를 올리면 진하게 */
+    .메뉴:hover li { opacity: 1; }
+
+    /* 항목마다 0.15초씩 늦게 시작 → 차례대로 나타남 */
+    .메뉴 li:nth-child(1) { transition-delay: 0s; }
+    .메뉴 li:nth-child(2) { transition-delay: 0.15s; }
+    .메뉴 li:nth-child(3) { transition-delay: 0.3s; }
+    .메뉴 li:nth-child(4) { transition-delay: 0.45s; }
+  </style>
+</head>
+<body>
+  <ul class="메뉴">
+    <li>홈</li><li>소개</li><li>작품</li><li>연락</li>
+  </ul>
+</body>
+</html>

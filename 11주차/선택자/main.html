@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>속성 선택자와 결합자</title>
+    <style>
+      * {
+        /* 전체 선택자 */
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px;
+        font-family: system-ui, sans-serif;
+      }
+      .자료목록 {
+        display: grid;
+        gap: 50px;
+        max-width: 560px;
+      }
+      .자료목록 > a {
+        /*바로 아래만 됨. */
+        padding: 12px;
+        border: 1px solid #9cadbf;
+        color: #173f68;
+      }
+      .자료목록 a[href^="https"] {
+        /* 자료목록 밑에 있는거 전부됨. */
+        border-left: 6px solid #245ba8;
+      }
+      .자료목록 a[href$=".pdf"] {
+        background: #fff7ed;
+      }
+      .자료목록 a[target="_blank"]::after {
+        content: " 새 창";
+        font-size: 0.85em;
+      }
+      .자료목록 span {
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>수업 자료</h1>
+      <nav class="자료목록" aria-label="수업 자료">
+        <a href="week06.pdf"><span>6주차 PDF</span></a>
+        <a
+          href="https://developer.mozilla.org/ko/"
+          target="_blank"
+          rel="noopener"
+        >
+          <span>MDN 선택자 문서</span>
+        </a>
+      </nav>
+    </main>
+  </body>
+</html>

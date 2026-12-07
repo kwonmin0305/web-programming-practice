@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>반응형 프로젝트 목록</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 1rem;
+        font-family: system-ui, sans-serif;
+      }
+      .project-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .project-grid article {
+        padding: 1.25rem;
+        border-radius: 0.75rem;
+        background: #dbeafe;
+        color: #1e3a8a;
+        font-weight: 700;
+      }
+      @media (min-width: 48rem) {
+        .project-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (min-width: 64rem) {
+        .project-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      @media (min-width: 84rem) {
+        .project-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="project-grid" aria-label="반응형 프로젝트 목록">
+      <article>가입 폼</article>
+      <article>시간표</article>
+      <article>이미지 갤러리</article>
+      <article>새로 만든것</article>
+    </section>
+  </body>
+</html>

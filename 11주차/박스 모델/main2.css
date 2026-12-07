@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+body {
+  margin: 0;
+  color: #172033;
+  font-family: system-ui, sans-serif;
+}
+
+.페이지 {
+  width: 90%;
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 24px;
+  border: 2px solid #245ba8;
+}
+
+.소개 {
+  margin-bottom: 24px;
+  text-align: center;
+}
+.배지 {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #245ba8;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.소개 h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.칸목록 {
+  display: flex;
+  flex-wrap: wrap;
+}
+.칸 {
+  width: 50%;
+  flex-shrink: 0;
+  padding: 20px;
+  border: 2px solid #9cadbf;
+}
+.칸 h2 {
+  font-size: 1.25rem;
+}
+.본문 {
+  line-height: 1.7;
+}
+.강조 {
+  font-weight: 700;
+  text-decoration: underline;
+}
+.취소 {
+  text-decoration: line-through;
+}
+.긴주소 {
+  overflow-wrap: break-word;
+}
+
+.메뉴 {
+  margin-top: 24px;
+  text-align: center;
+}
+.메뉴 a {
+  display: block;
+  /*페이지 맨 아래에 있는 "개념 보기"와 "실습 시작" 버튼만 
+  모양이 달라집니다.
+  
+  	     inline-block (이전)         	block (지금)
+배치	두 버튼이 한 줄에 나란히 놓임	버튼마다 한 줄씩, 위아래로 쌓임
+너비	글자 길이만큼만 차지	        가로 폭을 가득 채움
+  */
+
+  margin: 4px;
+  padding: 10px 16px;
+  border: 1px solid #245ba8;
+  color: #245ba8;
+  font-weight: 700;
+  text-decoration: none;
+}

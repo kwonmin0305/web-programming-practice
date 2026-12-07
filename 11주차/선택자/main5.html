@@ -1,0 +1,59 @@
+
+/*even을 odd*로 /
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>위치 선택자와 가상 요소</title>
+    <style>
+      body {
+        padding: 32px;
+        color: #172033;
+        font-family: system-ui, sans-serif;
+      }
+      .학습순서 {
+        max-width: 520px;
+        padding-left: 28px;
+      }
+      .학습순서 li {
+        padding: 10px;
+        border-bottom: 1px solid #cbd5e1;
+      }
+      .학습순서 li:first-child {
+        font-weight: 800;
+      }
+      .학습순서 li:nth-child(even) {
+        background: #eff6ff;
+      }
+      .학습순서 li:last-child {
+        border-bottom: 0;
+      }
+      .학습순서 li::marker {
+        color: #245ba8;
+        font-weight: 800;
+      }
+      .필수::before {
+        content: "필수 ";
+        color: #b91c1c;
+        font-weight: 800;
+      }
+      .완료::after {
+        content: " ✓";
+        color: #166534;
+        font-weight: 800;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>이번 주 학습 순서</h1>
+      <ol class="학습순서">
+        <li class="필수 완료">선택자 결과 확인</li>
+        <li>속성값 바꾸기</li>
+        <li class="필수">키보드로 이동하기</li>
+        <li>완성 화면 비교하기</li>
+      </ol>
+    </main>
+  </body>
+</html>

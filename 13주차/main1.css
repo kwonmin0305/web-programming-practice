@@ -1,0 +1,27 @@
+/*
+ position : sticky 평소에 제자리에 있다가 정해진 위치 되면 달라붙음.
+ position : absolute  부모 요소 안에서 움직임 부모 후보: sticky 제외 모든것?!,
+ position : relative   주로 absolute 부모 역할함. 
+ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.project-card { display: flex; flex-direction: column; gap: .75rem; }
+.project-card .actions { display: flex; gap: .5rem; margin-top: auto; }

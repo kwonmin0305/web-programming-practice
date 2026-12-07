@@ -1,0 +1,99 @@
+/* ① 변수 정의: :root(= <html>)에 적으면 문서 전체에서 쓸 수 있다
+   - 이름은 반드시 하이픈 두 개(--)로 시작한다
+   - 색 이름(파랑)이 아니라 역할(주색)로 짓는다 */
+:root {
+  --주색: #245ba8;
+  --보조색: #6d28d9;
+  --청록색: #0e7490;
+  --주황색: #c2410c;
+  --배경색: #eef3f8;
+  --면색: #fff;
+  --글자색: #172033;
+  --흰글자: #fff;
+
+  --여백: 24px;
+  --간격: 16px;
+  --둥근모서리: 16px;
+}
+
+/* 패딩·테두리를 width 안에 포함 */
+* { box-sizing: border-box; }
+
+/* ② 변수 사용: var(--이름) 으로 꺼내 쓴다
+   → :root 의 값 한 줄만 고치면 쓰는 곳이 모두 바뀐다 */
+body {
+  margin: 0;
+  padding: 32px 20px;
+  color: var(--글자색);
+  background: var(--배경색);
+  font-family: system-ui, sans-serif;
+}
+.페이지 { width: min(100%, 1040px); margin: auto; }
+.윗글 { font-weight: 800; letter-spacing: 0.12em; color: var(--주색); }
+
+.배경목록 { display: flex; flex-wrap: wrap; gap: var(--간격); }
+
+/* 네 카드가 같이 쓰는 틀 */
+.배경카드 {
+  flex: 1 1 300px;
+  min-height: 190px;
+  padding: var(--여백);
+  border-radius: var(--둥근모서리);
+  color: var(--흰글자);
+  background-repeat: no-repeat; /* 반복하지 않는다 */
+  background-position: center;  /* 가운데를 기준으로 */
+  background-size: cover;       /* 상자를 빈틈없이 채운다 */
+}
+.배경카드 h2 { margin-top: 0; }
+.배경카드 p { max-width: 34ch; line-height: 1.6; }
+
+/* 그라디언트는 색이 아니라 이미지 → background-color 가 아니라 background-image 에 쓴다 */
+
+/* 직선 그라디언트: 135deg = 왼쪽 위 → 오른쪽 아래
+   (0deg 가 위쪽, 시계 방향으로 돈다. 90deg = 오른쪽, 180deg = 아래) */
+.직선 { background-image: linear-gradient(135deg, var(--주색), var(--보조색)); }
+
+/* 색 정지점: 두 색의 위치를 같은 값(52%)으로 적으면 섞이지 않고 경계선이 생긴다 */
+.정지점 {
+  background-image: linear-gradient(to right, var(--청록색) 0 52%, var(--주황색) 52% 100%);
+}
+
+/* 원형 그라디언트: circle at 가로 세로 → 퍼지기 시작할 중심 위치 */
+.원형 {
+  background-image: radial-gradient(circle at 30% 20%, #fbbf24, #ea580c 48%, #7c2d12);
+}
+
+/* 배경 여러 장: 쉼표로 나열하면 앞에 적은 것이 위에 놓인다
+   size 로 한 칸 크기, position 으로 각 장의 시작 위치를 정하고 repeat 로 반복 */
+.무늬 {
+  color: var(--글자색);
+  background-color: var(--면색);
+  background-image:
+    radial-gradient(circle, rgba(36, 91, 168, 0.35) 0 7px, transparent 8px),
+    radial-gradient(circle, rgba(109, 40, 217, 0.3) 0 7px, transparent 8px);
+  background-size: 48px 48px;
+  background-position: 0 0, 24px 24px; /* 두 번째 장은 반 칸 어긋나게 */
+  background-repeat: repeat;
+}
+
+.필터영역 {
+  margin-top: 28px;
+  padding: var(--여백);
+  background: var(--면색);
+  border-radius: var(--둥근모서리);
+}
+.필터목록 { display: flex; flex-wrap: wrap; gap: var(--간격); }
+.필터목록 figure { flex: 1 1 180px; margin: 0; text-align: center; }
+.색견본 {
+  height: 120px;
+  margin-bottom: 8px;
+  border-radius: var(--둥근모서리);
+  background-image:
+    radial-gradient(circle at 30% 25%, #fde68a, transparent 35%),
+    linear-gradient(135deg, #0ea5e9, #7c3aed 55%, #ec4899);
+}
+
+/* filter: 요소를 그린 결과 전체(자식 포함)에 효과를 입힌다 */
+.흑백 { filter: grayscale(100%); }                   /* 100% = 완전 흑백 */
+.선명 { filter: saturate(180%) brightness(110%); }   /* 여러 개는 띄어쓰기로, 적은 순서대로 적용 */
+.흐림 { filter: blur(4px); }                         /* 값이 클수록 더 흐리다 */

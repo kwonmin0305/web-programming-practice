@@ -1,0 +1,78 @@
+<head> </head>
+<body>
+  <form>
+    <h1>동아리 가입 신청서</h1>
+    <div>
+      <label for="이름">이름 </label>
+      <input type="text" id="이름" name="이름 칸" />
+    </div>
+
+    <div>
+      <label for="비번">비번 </label>
+      <input type="password" id="비번" name="비번 칸" />
+    </div>
+
+    <div>
+      <label for="이메일"> 이메일 </label>
+      <input type="email" id="이메일" name="이메일 칸" />
+    </div>
+
+    <div>
+      <label for="학번">학번 </label>
+      <input type="text" id="학번" name="학번 칸" />
+    </div>
+
+    <fieldset>        
+        <lavel for="1학년">1학년</lavel>
+        <lavel for="2학년">2학년</lavel>
+        <lavel for="3학년">3학년</lavel>
+        <lavel for="4학년">4학년</lavel>
+
+        <input type="radio" id="1학년" name="학년" value="1">
+        <input type="radio" id="2학년" name="학년" value="2">
+        <input type="radio" id="3학년" name="학년" value="3">
+        <input type="radio" id="4학년" name="학년" value="4">
+    </fieldset>
+
+    <div>
+      <label for="관심분야">관심분야 
+        <div>
+            <label for="python"> python <label>
+            <input type="checkbox" id="python" name="파이썬 칸"/>
+        </div>
+
+        <div>
+            <label for="c">c <label>
+            <input type="checkbox" id="c" name="c언어 칸"/>
+        </div>
+
+         <div>
+            <label for="Java">Java <label>
+            <input type="checkbox" id="Java" name="자바 칸"/>
+        </div>
+      </label>
+    </div>
+
+    <div>
+        <label for="희망 면담일"></label>
+        <input type="date"   min="2026-09-01" max="2026-12-31">
+    </div>
+
+    <!-- 8.가입동기 -->
+ 
+      <div >
+        <label for="동기칸">가입 동기</label>
+        <textarea id="동기칸" name="가입동기" rows="5"></textarea>
+      </div>
+
+    <!-- 9. 보내기 버튼 -->
+     
+     <div>        
+        <button>보내기</button>
+    </div>
+
+    
+
+
+  </form>
+</body>

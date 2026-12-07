@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>예제 9-2 ·</title>
+    <style>
+      .상자 {
+        width: 180px;
+        padding: 30px 0;
+        text-align: center;
+        background: #dce9fa;
+        color: #1b4079;
+        border-radius: 12px;
+
+        /* 값을 하나씩 바꿔 보며 차이 확인 */
+        transition-property: background-color; /* 1.무엇을: 배경색만 */
+        transition-duration: 0.6s; /*2. 얼마 동안: 0.6초 */
+        transition-timing-function: ease-out; /*3. 어떤 속도로: 빠르게 시작 → 천천히 끝 */
+        transition-delay: 0.2s; /*4.언제부터: 0.2초 기다렸다가 시작 */
+      }
+
+      /* 마우스를 올리면 바뀔 색 */
+      .상자:hover {
+        background: #ea580c;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="상자">마우스를 올려 보라</div>
+  </body>
+</html>

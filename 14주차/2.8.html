@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>2.8 통합 실습 · 안내 카드</title>
+  <style>
+    .notice {
+      padding: 1rem 1.5rem;
+      border: 2px solid #34588a;
+      border-radius: .75rem;
+      background-color: #e2eeff;
+      color: #102a43;
+      /* 배경색과 위치를 0.6초 동안 바꿈, 0.15초 기다렸다가 시작 */
+      transition: background-color .6s ease-out .15s,
+                  transform .6s ease-out .15s;
+    }
+
+    /* 마우스를 올리거나 Tab 키로 골랐을 때 */
+    .notice:hover, .notice:focus-visible {
+      background-color: #9fe6c3;
+      transform: translateY(-4px);   /* 위로 4px 올라감 */
+    }
+
+    /* Tab 키로 골랐을 때 테두리 표시 */
+    .notice:focus-visible { outline: 3px solid #34588a; outline-offset: 3px; }
+
+    /* 움직임 줄이기를 켠 사용자는 효과 끔 */
+    @media (prefers-reduced-motion: reduce) {
+      .notice { transition: none; }
+      .notice:hover, .notice:focus-visible { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <button class="notice" type="button">동아리 체험 안내</button>
+</body>
+</html>

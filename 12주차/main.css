@@ -1,0 +1,104 @@
+/* 여러 곳에서 되풀이되는 값을 한곳에 모아 둔다 */
+:root {
+  --주색: #3f5ea8; /* 배지·윗글 */
+  --제목색: #2b3a5c; /* 제목 */
+  --글자색: #333; /* 본문 */
+  --배경색: #eef2f7; /* 페이지 바탕 */
+  --카드색: #fff; /* 카드 바탕 */
+  --테두리색: #e2e6ee; /* 연한 선 */
+
+  --여백: 24px;
+  --간격: 16px;
+  --둥근모서리: 16px;
+  --작은모서리: 0;
+  --큰모서리: 24px;
+
+  --카드그림자: 0 8px 20px rgba(43, 58, 92, 0.1);
+  --배지그림자: 0 6px 12px rgba(63, 94, 168, 0.3);
+}
+
+/* 패딩·테두리를 width 안에 포함 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 20px;
+  color: var(--글자색);
+  background: var(--배경색);
+  font-family: system-ui, sans-serif;
+}
+
+.페이지 {
+  width: min(100%, 760px);
+  margin: auto;
+}
+
+.머리말 {
+  margin-bottom: var(--간격);
+  text-align: center;
+}
+.배지 {
+  margin: 0;
+  color: var(--주색);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.머리말 h1 {
+  margin: 12px 0;
+  color: var(--제목색);
+  font-size: 28px;
+  text-shadow: 0 2px 4px rgba(43, 58, 92, 0.25);
+}
+
+.카드목록 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--간격);
+}
+
+/* A·B·C 공통 카드 틀 */
+.카드 {
+  flex: 1 1 200px;
+  min-height: 205px;
+  padding: var(--여백);
+  background: var(--카드색);
+  border: 1px solid var(--테두리색);
+  border-radius: var(--둥근모서리);
+  box-shadow: var(--카드그림자);
+}
+.카드 h2 {
+  margin: var(--간격) 0;
+  color: var(--제목색);
+  font-size: 20px;
+}
+.카드 p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* 원형 배지 */
+.원형배지 {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--주색);
+  color: var(--카드색);
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: var(--배지그림자);
+}
+
+/* B: 네 모서리 값 (왼쪽 위 → 오른쪽 위 → 오른쪽 아래 → 왼쪽 아래) */
+.비대칭카드 {
+  border-radius: var(--큰모서리) var(--작은모서리) var(--큰모서리) var(--작은모서리);
+}
+
+/* C: 안쪽 그림자 */
+.안쪽카드 {
+  border-radius: var(--작은모서리) var(--큰모서리) var(--작은모서리) var(--큰모서리);
+  box-shadow: inset 0 0 0 4px var(--테두리색);
+}

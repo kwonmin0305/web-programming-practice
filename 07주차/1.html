@@ -1,0 +1,65 @@
+<form>
+  <h1>동아리 가입 신청</h1>
+  <p>모든 필수 항목에는 (필수)라고 표시되어 있습니다.</p>
+  <label> 비밀번호 입력</label>
+
+  <input type="password" name="password" />
+
+  <label>radio 표시</label>
+  <input type="radio" name="radio" />
+
+  <label>이름(필수)</label>
+  <!-- 이름 칸 name #서버로 보내지는 key #id와는 다름 css 내부용 -->
+  <input type="text" name="이름" />
+  <!-- 보내기 버튼 -->
+  <button type="submit">보내기</button>
+
+  <!-- 이름 -->
+  <label for="name">이름 (필수)</label>
+  <input type="text" id="name" name="name" required />
+
+  <!-- 전자우편 -->
+  <label for="email">전자우편 (필수)</label>
+  <input type="email" id="email" name="email" required />
+
+  <!-- 학번 -->
+  <label fro="student-id">학번</label>
+  <input type="text" id="student-id" name="studentId" />
+
+  <!-- 학년 -->
+  <fieldset>
+    <legend>학년</legend>
+    <label><input type="radio" name="grade" value="1" /> 1학년</label>
+    <label><input type="radio" name="grade" value="2" /> 2학년</label>
+    <label><input type="radio" name="grade" value="3" /> 3학년</label>
+    <label><input type="radio" name="grade" value="4" /> 4학년</label>
+  </fieldset>
+
+  <!-- 관심 분야: 여러 개 선택 -->
+  <fieldset>
+    <legend>관심 분야</legend>
+    <label
+      ><input
+        type="checkbox"
+        name="interest"
+        value="planning                                               "
+      />
+      기획</label
+    >
+    <label
+      ><input type="checkbox" name="interest" value="design" /> 디자인</label
+    >
+    <label><input type="checkbox" name="interest" value="dev" /> 개발</label>
+  </fieldset>
+
+  <!-- 희망 면담일 -->
+  <label for="interview-date">희망 면담일</label>
+  <input type="date" id="interview-date" name="interviewDate" />
+
+  <!-- 가입 동기 -->
+  <label for="motivation">가입 동기</label>
+  <textarea id="motivation" name="motivation" rows="5"></textarea>
+
+  <!-- 제출 -->
+  <button type="submit">보내기</button>
+</form>

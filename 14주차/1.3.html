@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>예제 9-1 · 즉시 바뀜과 부드럽게 바뀜</title>
+    <style>
+      /* 두 버튼 공통 모양 */
+      button {
+        padding: 14px 26px;
+        border: none;
+        border-radius: 10px;
+        background: #dce9fa;
+        color: #1b4079;
+        font-size: 15px;
+        cursor: pointer;
+      }
+
+      /* 0.4초 동안 천천히 색이 바뀜 (두 버튼의 차이는 이 한 줄뿐) */
+      .부드럽게 {
+        transition: background-color 0.4s;
+      }
+
+      /* 마우스를 올리면 바뀔 색(둘다 적용 됨.)*/
+      button:hover {
+        background: #245ba8;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="즉시">즉시 바뀐다</button>
+    <!-- 색이 바로 바뀜 -->
+    <button class="부드럽게">부드럽게 바뀐다</button>
+    <!-- 색이 천천히 바뀜 -->
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>폼 상태 선택자</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        padding: 32px;
+        font-family: system-ui, sans-serif;
+      }
+      .입력영역 {
+        max-width: 520px;
+        padding: 18px;
+        border: 1px solid #cbd5e1;
+      }
+      .입력영역:focus-within {
+        background: #eff6ff;
+      }
+      input[type="email"] {
+        width: 100%;
+        margin: 8px 0;
+        padding: 10px;
+        font: inherit;
+      }
+      input[required]:invalid {
+        border: 3px solid #b91c1c;
+      }
+      input[required]:valid {
+        border: 3px solid #166534;
+      }
+      input:focus-visible {
+        outline: 3px solid #245ba8;
+        outline-offset: 2px;
+      }
+      #동의:checked + label {
+        color: #166534;
+        font-weight: 800;
+      }
+      .완료메시지 {
+        display: none;
+      }
+      #동의:checked ~ .완료메시지 {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>수업 알림 신청</h1>
+      <section class="입력영역">
+        <label for="이메일">이메일 주소</label>
+        <input
+          id="이메일"
+          type="email"
+          required
+          placeholder="student@example.com"
+        />
+        <input id="동의" type="checkbox" />
+        <label for="동의">알림 수신에 동의합니다</label>
+        <p class="완료메시지">동의 상태가 확인되었습니다.</p>
+      </section>
+    </main>
+  </body>
+</html>

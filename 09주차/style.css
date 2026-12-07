@@ -1,0 +1,23 @@
+h1 {
+  color: pink;
+  font-size: 3ex;
+}
+p {
+  color: blue;
+  line-height: 1.8;
+}
+
+.highlight {
+  color:antiquewhite;
+  background: rgb(36 91 168 / 0.3);
+  padding: 4px 8px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.point {
+  color: rgb(98, 0, 255);
+}
+
+#top {
+  border-bottom: 2px solid purple;
+}

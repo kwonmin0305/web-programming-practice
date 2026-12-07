@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <!-- 모바일에서 화면 너비에 맞게 표시 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>둥근 모서리와 그림자 통합 실습</title>
+    <!-- 모서리·그림자 스타일은 main.css에서 정의 연결 코드임.  -->
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <main class="페이지">
+      <header class="머리말">
+        <p class="배지">CSS VISUAL CARD</p>
+        <h1>모서리와 그림자로 카드의 깊이를 만든다</h1>
+        <p>세 카드의 모서리와 그림자 방향을 비교해 보세요.</p>
+      </header>
+
+      <!-- aria-label: 스크린 리더에 이 영역의 목적을 알려 줌 -->
+      <section class="카드목록" aria-label="카드 시각 효과 비교">
+        <!-- A: border-radius 한 값 + 바깥 box-shadow -->
+        <article class="카드 기본카드">
+          <!-- aria-hidden: 장식용 배지는 스크린 리더가 읽지 않음 -->
+          <span class="원형배지" aria-hidden="true">A</span>
+          <h2>기본 카드</h2>
+          <p>네 모서리를 같은 값으로 둥글게 하고 바깥 그림자를 적용했습니다.</p>
+        </article>
+
+        <!-- B: border-radius 네 값 (왼쪽 위 → 오른쪽 위 → 오른쪽 아래 → 왼쪽 아래) -->
+        <article class="카드 비대칭카드">
+          <span class="원형배지" aria-hidden="true">B</span>
+          <h2>네 값 카드</h2>
+          <p>네 모서리 값을 시계 방향으로 다르게 지정했습니다.</p>
+        </article>
+
+        <!-- C: box-shadow에 inset을 붙여 안쪽 그림자 -->
+        <article class="카드 안쪽카드">
+          <span class="원형배지" aria-hidden="true">C</span>
+          <h2>안쪽 그림자 카드</h2>
+          <p><code>inset</code> 그림자로 눌린 패널처럼</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

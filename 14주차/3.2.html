@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>예제 9-4 · 다섯 곡선 동시 비교</title>
+  <style>
+    .무대 { border: 2px dashed #cbd5e1; border-radius: 10px; padding: 12px; }
+
+    .말 {
+      width: 116px; padding: 7px 10px; margin: 7px 0; border-radius: 6px;
+      background: #245ba8; color: #fff; font-size: 12px;
+      transition: transform 1.2s;   /* 시간은 다섯 개 모두 1.2초로 같음 */
+    }
+
+    /* 속도만 다르게 */
+    .c1 { transition-timing-function: linear; }       /* 처음부터 끝까지 같은 속도 */
+    .c2 { transition-timing-function: ease; }         /* 기본값 */
+    .c3 { transition-timing-function: ease-in; }      /* 느리게 시작 */
+    .c4 { transition-timing-function: ease-out; }     /* 느리게 끝남 */
+    .c5 { transition-timing-function: ease-in-out; }  /* 느리게 시작, 느리게 끝남 */
+
+    /* 무대에 마우스를 올리면 다섯 막대가 오른쪽으로 180px 이동 */
+    .무대:hover .말 { transform: translateX(180px); }
+  </style>
+</head>
+<body>
+  <div class="무대">
+    <div class="말 c1">linear</div>
+    <div class="말 c2">ease</div>
+    <div class="말 c3">ease-in</div>
+    <div class="말 c4">ease-out</div>
+    <div class="말 c5">ease-in-out</div>
+  </div>
+</body>
+</html>

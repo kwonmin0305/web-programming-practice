@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+body {
+  margin: 0;
+  color: #172033;
+  font-family: system-ui, sans-serif;
+}
+
+.페이지 {
+  width: 90%;
+  max-width: 960px;
+  margin: 48px auto; /* 수정: 32px auto → 48px auto */
+  padding: 40px; /* 수정: 24px → 40px */
+  border: 2px solid #245ba8;
+  border-radius: 20px; /* 추가: 모서리 둥글게 */
+}
+
+.소개 {
+  margin-bottom: 40px; /* 수정: 24px → 40px */
+  text-align: center;
+}
+.배지 {
+  display: inline-block;
+  padding: 8px 16px; /* 수정: 6px 10px → 8px 16px */
+  border: 1px solid #245ba8;
+  border-radius: 999px; /* 추가: 알약 모양 */
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.소개 h1 {
+  margin: 20px 0 12px; /* 추가: 브라우저 기본 margin 대신 직접 지정 */
+  font-size: 2rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.칸목록 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* 추가: 카드 사이 간격 */
+}
+.칸 {
+  width: calc(50% - 8px); /* 수정: 50% → calc(50% - 8px), gap만큼 줄여서 한 줄 유지 */
+  flex-shrink: 0;
+  padding: 28px; /* 수정: 20px → 28px */
+  border: 2px solid #9cadbf;
+  border-radius: 12px; /* 추가: 모서리 둥글게 */
+}
+.칸 h2 {
+  margin-top: 0; /* 추가: 카드 위쪽 여백 제거 */
+  font-size: 1.25rem;
+}
+.본문 {
+  line-height: 1.7;
+}
+.강조 {
+  font-weight: 700;
+  text-decoration: underline;
+}
+.취소 {
+  text-decoration: line-through;
+}
+.긴주소 {
+  overflow-wrap: break-word;
+}
+
+.메뉴 {
+  margin-top: 40px; /* 수정: 24px → 40px */
+  text-align: center;
+}
+.메뉴 a {
+  display: block;
+  margin: 8px 0; /* 수정: 4px → 8px 0 */
+  padding: 14px 24px; /* 수정: 10px 16px → 14px 24px */
+  border: 1px solid #245ba8;
+  border-radius: 8px; /* 추가: 모서리 둥글게 */
+  color: #245ba8;
+  font-weight: 700;
+  text-decoration: none;
+}

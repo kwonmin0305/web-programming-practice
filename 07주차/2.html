@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>동아리 가입 신청</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 20px;
+        font-family: system-ui, sans-serif;
+        color: #e4e9f1;
+        background: #0f141c;
+      }
+      main {
+        width: min(100%, 680px);
+        margin: auto;
+        padding: 28px;
+        border: 1px solid #2a3442;
+        border-radius: 18px;
+        background: #18202b;
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
+      }
+      h1 {
+        margin-top: 0;
+        color: #8fc1ff;
+      }
+      form,
+      .field {
+        display: grid;
+        gap: 10px;
+      }
+      form {
+        gap: 20px;
+      }
+      label,
+      legend {
+        font-weight: 700;
+      }
+      input,
+      textarea {
+        width: 100%;
+        padding: 11px 12px;
+        border: 1px solid #3a4758;
+        border-radius: 8px;
+        font: inherit;
+      }
+      fieldset {
+        display: grid;
+        gap: 10px;
+        margin: 0;
+        padding: 16px;
+        border: 1px solid #2f3b4a;
+        border-radius: 10px;
+      }
+      .options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+      }
+      .options label {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .options input {
+        width: auto;
+      }
+      :focus-visible {
+        outline: 3px solid #5aa2ff;
+        outline-offset: 3px;
+      }
+      button {
+        min-height: 46px;
+        border: 0;
+        border-radius: 10px;
+        background: #3d82e0;
+        color: #fff;
+        font: inherit;
+        font-weight: 800;
+        cursor: pointer;
+      }
+      footer {
+        width: min(100%, 680px);
+        margin: 24px auto 0;
+        text-align: center;
+        font-size: 0.9rem;
+        color: #8a97a8;
+      }
+      footer p {
+        margin: 4px 0;
+      }
+      footer a {
+        color: #8fc1ff;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>동아리 가입 신청</h1>
+      <p>모든 필수 항목에는 (필수)라고 표시되어 있습니다.</p>
+      <form onsubmit="event.preventDefault()">
+        <div class="field">
+          <label for="이름칸">이름 (필수)</label>
+          <input type="text" id="이름칸" name="이름" required />
+        </div>
+
+        <div class="field">
+          <label for="비밀번호칸">비밀번호 (필수)</label>
+          <input
+            type="password"
+            id="비밀번호칸"
+            name="비밀번호"
+            autocomplete="new-password"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="메일칸">전자우편 (필수)</label>
+          <input type="email" id="메일칸" name="전자우편" required />
+        </div>
+
+        <div class="field">
+          <label for="학번칸">학번</label>
+          <input type="text" id="학번칸" name="학번" inputmode="numeric" />
+        </div>
+
+        <fieldset>
+          <legend>학년</legend>
+          <div class="options">
+            <label><input type="radio" name="학년" value="1" /> 1학년</label>
+            <label><input type="radio" name="학년" value="2" /> 2학년</label>
+            <label><input type="radio" name="학년" value="3" /> 3학년</label>
+            <label><input type="radio" name="학년" value="4" /> 4학년</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>관심 분야</legend>
+          <div class="options">
+            <label
+              ><input type="checkbox" name="관심분야" value="기획" />
+              기획</label
+            >
+            <label
+              ><input type="checkbox" name="관심분야" value="디자인" />
+              디자인</label
+            >
+            <label
+              ><input type="checkbox" name="관심분야" value="개발" />
+              개발</label
+            >
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="면담일칸">희망 면담일</label>
+          <input
+            type="date"
+            id="면담일칸"
+            name="희망면담일"
+            min="2026-09-01"
+            max="2026-12-31"
+          />
+        </div>
+
+        <div class="field">
+          <label for="동기칸">가입 동기</label>
+          <textarea id="동기칸" name="가입동기" rows="5"></textarea>
+        </div>
+
+        <button type="submit">보내기</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>© 2026 웹프로그래밍 동아리</p>
+      <p>문의: <a href="footergmail.com">footergmail.com</a></p>
+    </footer>
+  </body>
+</html>
